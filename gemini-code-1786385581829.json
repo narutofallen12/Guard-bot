@@ -1,0 +1,16 @@
+{
+  "name": "discord-security-bot",
+  "version": "3.0.0",
+  "description": "Zero-Crash Easy Security & Management Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
